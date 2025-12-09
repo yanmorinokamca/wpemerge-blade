@@ -31,8 +31,9 @@
     ]
   },
   "require": {
-    "php": "^7.0|^8.0",
-    "illuminate/view": "^7.30.6",
-    "htmlburger/wpemerge": "~0.17.0"
+    "php": "^8.0",
+    "guzzlehttp/psr7": "^2",
+    "htmlburger/wpemerge": "~0.17.0",
+    "illuminate/view": "^7.30.6"
   }
 }
